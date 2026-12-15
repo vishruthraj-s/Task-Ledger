@@ -1,0 +1,6 @@
+{
+  "name": "TaskLedger",
+  "description": "Full-stack task workspace with categories, comment threads, overdue tracking, role-based access, and live database analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
